@@ -1,0 +1,162 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-admin-navy: #1b365d;
+  --color-admin-canvas: #f9fafb;
+  --color-admin-accent: #5f9bfe;
+  --color-admin-secondary: #6b7280;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Floating WhatsApp FAB — subtle idle pulse on glow */
+@keyframes whatsapp-fab-glow {
+  0%,
+  100% {
+    box-shadow:
+      0 8px 30px rgb(37 211 102 / 0.4),
+      0 2px 10px rgb(0 0 0 / 0.08);
+  }
+  50% {
+    box-shadow:
+      0 10px 38px rgb(37 211 102 / 0.52),
+      0 3px 12px rgb(0 0 0 / 0.1);
+  }
+}
+
+@layer utilities {
+  .animate-whatsapp-fab {
+    animation: whatsapp-fab-glow 2.8s ease-in-out infinite;
+  }
+
+  .hover\:whatsapp-fab-hover:hover {
+    box-shadow:
+      0 12px 44px rgb(37 211 102 / 0.55),
+      0 6px 20px rgb(37 211 102 / 0.28),
+      0 2px 8px rgb(0 0 0 / 0.12);
+  }
+}
+
+/* Shop listing — dual price range (accent thumbs on #5f9bfe) */
+@layer components {
+  .shop-dual-range {
+    position: relative;
+    height: 2.75rem;
+    touch-action: none;
+  }
+
+  .shop-dual-range__track {
+    position: absolute;
+    inset-inline: 2px;
+    top: 50%;
+    height: 6px;
+    translate: 0 -50%;
+    border-radius: 9999px;
+    background: #e5e7eb;
+  }
+
+  .shop-dual-range__fill {
+    position: absolute;
+    top: 50%;
+    height: 6px;
+    translate: 0 -50%;
+    border-radius: 9999px;
+    background: rgb(95 155 254 / 0.45);
+    pointer-events: none;
+  }
+
+  .shop-dual-range input[type='range'] {
+    position: absolute;
+    inset-inline: 0;
+    top: 50%;
+    translate: 0 -50%;
+    width: 100%;
+    height: 6px;
+    margin: 0;
+    appearance: none;
+    background: transparent;
+    pointer-events: none;
+  }
+
+  .shop-dual-range input[type='range']::-webkit-slider-runnable-track {
+    height: 6px;
+    background: transparent;
+    border-radius: 9999px;
+  }
+
+  .shop-dual-range input[type='range']::-webkit-slider-thumb {
+    appearance: none;
+    pointer-events: auto;
+    width: 18px;
+    height: 18px;
+    margin-top: -6px;
+    border-radius: 9999px;
+    border: 2px solid #fff;
+    background: #5f9bfe;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+    cursor: pointer;
+  }
+
+  .shop-dual-range input[type='range']::-moz-range-track {
+    height: 6px;
+    background: transparent;
+    border-radius: 9999px;
+  }
+
+  .shop-dual-range input[type='range']::-moz-range-thumb {
+    pointer-events: auto;
+    width: 18px;
+    height: 18px;
+    border-radius: 9999px;
+    border: 2px solid #fff;
+    background: #5f9bfe;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+    cursor: pointer;
+  }
+
+  .shop-dual-range-min {
+    z-index: 2;
+  }
+
+  .shop-dual-range-max {
+    z-index: 3;
+  }
+
+  /**
+   * Products listing — filter panel scroll (desktop, inside card).
+   * direction:rtl on the element in JSX places the bar on the inner-start (left in LTR).
+   * Thin bar; thumb only on hover / focus-within.
+   */
+  @media (min-width: 1024px) {
+    .shop-filters-scrollbar {
+      scrollbar-width: thin;
+      scrollbar-color: transparent transparent;
+    }
+
+    .shop-filters-scrollbar:hover,
+    .shop-filters-scrollbar:focus-within {
+      scrollbar-color: rgb(203 213 225) transparent;
+    }
+
+    .shop-filters-scrollbar::-webkit-scrollbar {
+      width: 2px;
+    }
+
+    .shop-filters-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .shop-filters-scrollbar::-webkit-scrollbar-thumb {
+      background-color: transparent;
+      border-radius: 9999px;
+    }
+
+    .shop-filters-scrollbar:hover::-webkit-scrollbar-thumb,
+    .shop-filters-scrollbar:focus-within::-webkit-scrollbar-thumb {
+      background-color: rgb(203 213 225);
+    }
+  }
+}

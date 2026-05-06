@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="45%" stop-color="#2d4a6f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="920" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5f9bfe" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5f9bfe" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1220" height="880" x="0" y="100" fill="url(#shine)"/>
+  <circle cx="1650" cy="220" r="180" fill="#5f9bfe" opacity="0.06"/>
+  <circle cx="1480" cy="900" r="320" fill="#1B365D" opacity="0.35"/>
+  <!-- abstract part shapes -->
+  <g opacity="0.12" stroke="#e2e8f0" stroke-width="2">
+    <ellipse cx="520" cy="420" rx="120" ry="40" transform="rotate(-12 520 420)"/>
+    <ellipse cx="720" cy="480" rx="90" ry="28" transform="rotate(8 720 480)"/>
+    <path d="M380 580 L580 540 L620 620 L400 680 Z"/>
+    <circle cx="920" cy="360" r="45"/>
+  </g>
+</svg>

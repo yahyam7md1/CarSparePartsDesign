@@ -1,0 +1,327 @@
+import type { FitmentVehicle } from '../components/CompatibleVehiclesModal'
+
+/** Seed fitment rows keyed by product id (inventory row id) */
+export const FITMENT_BY_PRODUCT_ID: Record<string, FitmentVehicle[]> = {
+  '1': [
+    {
+      brand: 'BMW',
+      series: '3 Series (F3x)',
+      chassis: 'F30',
+      yearRange: '2012–2019',
+    },
+    {
+      brand: 'BMW',
+      series: '3 Series (F3x)',
+      chassis: 'F31',
+      yearRange: '2012–2019',
+    },
+    {
+      brand: 'BMW',
+      series: '4 Series',
+      chassis: 'F32',
+      yearRange: '2014–2020',
+    },
+    {
+      brand: 'BMW',
+      series: '4 Series',
+      chassis: 'F36',
+      yearRange: '2014–2020',
+    },
+    {
+      brand: 'BMW',
+      series: '3 Series GT',
+      chassis: 'F34',
+      yearRange: '2013–2020',
+    },
+    {
+      brand: 'BMW',
+      series: '3 Series',
+      chassis: 'E90',
+      yearRange: '2005–2012',
+    },
+    {
+      brand: 'BMW',
+      series: '3 Series',
+      chassis: 'E92',
+      yearRange: '2006–2013',
+    },
+    {
+      brand: 'BMW',
+      series: 'M3',
+      chassis: 'E90',
+      yearRange: '2008–2013',
+    },
+    {
+      brand: 'BMW',
+      series: 'M3',
+      chassis: 'E92',
+      yearRange: '2008–2013',
+    },
+    {
+      brand: 'BMW',
+      series: '2 Series',
+      chassis: 'F22',
+      yearRange: '2014–2021',
+    },
+    {
+      brand: 'BMW',
+      series: '2 Series Active Tourer',
+      chassis: 'F45',
+      yearRange: '2014–2021',
+    },
+    {
+      brand: 'BMW',
+      series: '4 Series Gran Coupé',
+      chassis: 'F36',
+      yearRange: '2014–2020',
+    },
+  ],
+  '2': [
+    {
+      brand: 'BMW',
+      series: '5 Series (G3x)',
+      chassis: 'G30',
+      yearRange: '2017–2023',
+    },
+    {
+      brand: 'BMW',
+      series: '5 Series (G3x)',
+      chassis: 'G31',
+      yearRange: '2017–2024',
+    },
+    {
+      brand: 'BMW',
+      series: '6 Series GT',
+      chassis: 'G32',
+      yearRange: '2017–2024',
+    },
+    {
+      brand: 'BMW',
+      series: '3 Series',
+      chassis: 'G20',
+      yearRange: '2019–2024',
+    },
+    {
+      brand: 'BMW',
+      series: 'X3',
+      chassis: 'G01',
+      yearRange: '2018–2024',
+    },
+    {
+      brand: 'BMW',
+      series: 'X4',
+      chassis: 'G02',
+      yearRange: '2019–2024',
+    },
+    {
+      brand: 'BMW',
+      series: 'X5',
+      chassis: 'G05',
+      yearRange: '2019–2024',
+    },
+    {
+      brand: 'BMW',
+      series: 'X7',
+      chassis: 'G07',
+      yearRange: '2019–2024',
+    },
+  ],
+  '3': [
+    {
+      brand: 'Mercedes-Benz',
+      series: 'C-Class (W205)',
+      chassis: 'W205',
+      yearRange: '2014–2021',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'C-Class Coupé',
+      chassis: 'C205',
+      yearRange: '2016–2021',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'E-Class (W212)',
+      chassis: 'W212',
+      yearRange: '2009–2016',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'E-Class (W213)',
+      chassis: 'W213',
+      yearRange: '2016–2023',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'GLC',
+      chassis: 'X253',
+      yearRange: '2016–2022',
+    },
+  ],
+  '4': [
+    {
+      brand: 'Land Rover',
+      series: 'Discovery 5',
+      chassis: 'L462',
+      yearRange: '2017–2024',
+    },
+    {
+      brand: 'Land Rover',
+      series: 'Range Rover Sport',
+      chassis: 'L494',
+      yearRange: '2018–2024',
+    },
+    {
+      brand: 'Land Rover',
+      series: 'Range Rover',
+      chassis: 'L405',
+      yearRange: '2013–2022',
+    },
+    {
+      brand: 'Land Rover',
+      series: 'Defender',
+      chassis: 'L663',
+      yearRange: '2020–2024',
+    },
+  ],
+  '5': [
+    {
+      brand: 'VW',
+      series: 'Golf Mk7',
+      chassis: '5G',
+      yearRange: '2012–2019',
+    },
+    {
+      brand: 'Audi',
+      series: 'A3 8V',
+      chassis: '8V',
+      yearRange: '2012–2020',
+    },
+    {
+      brand: 'Audi',
+      series: 'A4 B9',
+      chassis: 'B9',
+      yearRange: '2016–2023',
+    },
+    {
+      brand: 'Seat',
+      series: 'León III',
+      chassis: '5F',
+      yearRange: '2012–2020',
+    },
+    {
+      brand: 'Škoda',
+      series: 'Octavia III',
+      chassis: '5E',
+      yearRange: '2013–2020',
+    },
+    {
+      brand: 'VW',
+      series: 'Passat B8',
+      chassis: '3G',
+      yearRange: '2015–2023',
+    },
+    {
+      brand: 'VW',
+      series: 'Tiguan II',
+      chassis: 'AD',
+      yearRange: '2016–2024',
+    },
+    {
+      brand: 'Audi',
+      series: 'Q3 F3',
+      chassis: 'F3',
+      yearRange: '2018–2024',
+    },
+    {
+      brand: 'VW',
+      series: 'T-Roc',
+      chassis: 'A11',
+      yearRange: '2017–2024',
+    },
+    {
+      brand: 'VW',
+      series: 'Arteon',
+      chassis: '3H',
+      yearRange: '2017–2024',
+    },
+  ],
+  '6': [
+    {
+      brand: 'Mercedes-Benz',
+      series: 'C-Class (W204)',
+      chassis: 'W204',
+      yearRange: '2007–2014',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'C-Class (W205)',
+      chassis: 'W205',
+      yearRange: '2014–2021',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'E-Class (W212)',
+      chassis: 'W212',
+      yearRange: '2009–2016',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'GLK',
+      chassis: 'X204',
+      yearRange: '2008–2015',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'SLK',
+      chassis: 'R172',
+      yearRange: '2011–2020',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'CLA',
+      chassis: 'C117',
+      yearRange: '2013–2019',
+    },
+    {
+      brand: 'Mercedes-Benz',
+      series: 'GLA',
+      chassis: 'X156',
+      yearRange: '2014–2020',
+    },
+  ],
+  '7': [
+    {
+      brand: 'BMW',
+      series: '3 Series (F3x)',
+      chassis: 'F30',
+      yearRange: '2012–2019',
+    },
+    {
+      brand: 'BMW',
+      series: '3 Series (F3x)',
+      chassis: 'F31',
+      yearRange: '2012–2019',
+    },
+    {
+      brand: 'BMW',
+      series: '3 Series',
+      chassis: 'E90',
+      yearRange: '2005–2012',
+    },
+  ],
+  '8': [
+    {
+      brand: 'Audi',
+      series: 'A4 B9',
+      chassis: 'B9',
+      yearRange: '2016–2023',
+    },
+    {
+      brand: 'Audi',
+      series: 'A5 B9',
+      chassis: 'B9',
+      yearRange: '2017–2024',
+    },
+  ],
+}
